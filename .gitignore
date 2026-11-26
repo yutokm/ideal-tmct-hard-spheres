@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+output/
+output_quick/
+.DS_Store
+*~
+code/check_geff.py

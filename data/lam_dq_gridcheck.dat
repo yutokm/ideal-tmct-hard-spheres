@@ -1,0 +1,2 @@
+TMCT dq=0.1 qc= 28.0 phi_c=0.5824115 lambda=0.8551 (cubic 0.8551) a=0.245 b=0.383 gamma=3.35 q(f<1e-4)=27.95 [979s]
+MCT dq=0.1 qc= 28.0 phi_c=0.5164620 lambda=0.7069 (cubic 0.7069) a=0.324 b=0.629 gamma=2.34 q(f<1e-4)=nan [1163s]

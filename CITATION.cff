@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite the article below."
+title: "Code and data for: Exponent parameter and intrinsic wave-vector cutoff in the ideal time-convolutionless mode-coupling theory of hard spheres"
+version: 1.0.0
+license: MIT
+authors:
+  - family-names: Kimura
+    given-names: Yuto
+    affiliation: "Department of Mechanical Engineering, National Institute of Technology (KOSEN), Kagawa College"
+preferred-citation:
+  type: article
+  title: "Exponent parameter and intrinsic wave-vector cutoff in the ideal time-convolutionless mode-coupling theory of hard spheres"
+  authors:
+    - family-names: Kimura
+      given-names: Yuto
+  journal: "APS Open Science"
+  status: submitted
+  year: 2026
